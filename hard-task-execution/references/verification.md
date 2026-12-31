@@ -58,6 +58,11 @@ available:
 - Reconcile: parts should sum to wholes, rates times bases should match
   totals, before-plus-delta should equal after. Reconciliation failures are
   the cheapest bug detector in quantitative work.
+- Know reconciliation's blind spot: it only catches errors introduced
+  *between* source and output. A defect present in the source itself (a
+  duplicated row, a wrong input) reconciles perfectly on both sides. Pair
+  reconciliation with invariant checks on the data itself — duplicates, gaps,
+  out-of-range values, impossible dates.
 - Check units and denominators explicitly. A large fraction of quantitative
   errors are unit errors wearing plausible numbers.
 

@@ -5,12 +5,15 @@ description: >-
   capable model) decomposes hard tasks, verifies its own work, and decides what
   to do next. Use this skill whenever a task is multi-step, ambiguous,
   high-stakes, open-ended, or likely to require more than a handful of tool
-  calls — building or refactoring code, producing financial models or legal
-  drafts, long research or analysis, agentic workflows, document generation
-  pipelines, or anything where a wrong intermediate step silently corrupts the
-  final result. Also use it when a task is going badly: repeated failures,
-  drifting scope, or uncertainty about whether the work is actually done. If in
-  doubt about whether a task is "hard," it probably is — consult this skill.
+  calls — building or refactoring code, debugging or diagnosing a problem whose
+  cause isn't obvious, producing financial models, spreadsheets, or legal
+  drafts, consolidating or analyzing data, long research, planning a project or
+  migration, auditing work for errors, comparing options to make a
+  recommendation, agentic workflows, document generation pipelines, or anything
+  where a wrong intermediate step silently corrupts the final result. Also use
+  it when a task is going badly mid-flight: repeated failures, drifting scope,
+  or uncertainty about whether the work is actually done. If in doubt about
+  whether a task is "hard," it probably is — consult this skill.
 ---
 
 # Hard Task Execution
